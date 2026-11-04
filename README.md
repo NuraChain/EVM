@@ -3,6 +3,14 @@ src="repo_header.svg"
 alt="Cosmos EVM - A plug-and-play solution that adds EVM compatibility and customizability to your chain"
 />
 
+## Nura Chain EVM Implementation
+
+This repository contains the Cosmos EVM codebase used by the **Nura Chain** blockchain project to provide Ethereum Virtual Machine compatibility alongside the Cosmos SDK. It is the developer-facing foundation for deploying Solidity smart contracts, exposing Ethereum-compatible JSON-RPC and connecting standard EVM tooling to Nura Chain.
+
+Nura Chain uses chain ID **1020**. Network users can visit the [Nura Chain website](https://nurachain.net) and inspect activity in the [Nura Chain block explorer](https://explorer.nurachain.net).
+
+For network-specific configuration, releases and deployment details, use the Nura Chain project documentation and the configuration included in this repository. The upstream Cosmos EVM concepts and integration guidance below remain applicable to the underlying codebase.
+
 ## What is Cosmos EVM?
 
 Cosmos EVM is a plug-and-play solution that adds EVM compatibility and customizability to your Cosmos SDK chain. Cosmos EVM is used by Ondo, Mezo, Mantra, XRP sidechain, Telegram Application Chain (TAC), Stable, and others. Cosmos EVM equips Cosmos chains with complete Ethereum capabilities: Solidity smart contracts, Ethereum JSON-RPC, native support for the EVM wallet/token/user experience, and access to the entire Ethereum developer ecosystem. Its precompiles and extensions allow developers to leverage modules like [IBC](https://github.com/cosmos/ibc-go) with EVM and get native ERC-20 support for tokens on Cosmos. 
