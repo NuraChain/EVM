@@ -19,7 +19,7 @@
       "accounts": [
         {
           "@type": "/cosmos.auth.v1beta1.BaseAccount",
-          "address": "nura1qas5jyedxj8fs0nh5hnnx460dz7hhnqqtgjzk2",
+          "address": "nura19medtgy4l40v66rdn8kne50el7glcvt8fazx5w",
           "pub_key": null,
           "account_number": "0",
           "sequence": "0"
@@ -36,7 +36,7 @@
       },
       "balances": [
         {
-          "address": "nura1qas5jyedxj8fs0nh5hnnx460dz7hhnqqtgjzk2",
+          "address": "nura19medtgy4l40v66rdn8kne50el7glcvt8fazx5w",
           "coins": [
             {
               "denom": "anura",
@@ -182,10 +182,10 @@
                 },
                 "min_self_delegation": "1",
                 "delegator_address": "",
-                "validator_address": "nuravaloper1qas5jyedxj8fs0nh5hnnx460dz7hhnqqjsmf6u",
+                "validator_address": "nuravaloper19medtgy4l40v66rdn8kne50el7glcvt8s9tdcc",
                 "pubkey": {
                   "@type": "/cosmos.crypto.ed25519.PubKey",
-                  "key": "jgN6871YPFF2EcvuphVMXONvCvf7vB8AsSab1Y1mphA="
+                  "key": "9qA55hHeB3krMAEvyZYZ81j6JdyzMITSqUAig+elVUE="
                 },
                 "value": {
                   "denom": "anura",
@@ -193,7 +193,7 @@
                 }
               }
             ],
-            "memo": "c2738038b8754ae498e71d415ee274c1abf70785@1.1.1.1:26656",
+            "memo": "87ca2759704ed9bf12af565f38defd95b6b81647@1.1.1.1:26656",
             "timeout_height": "0",
             "unordered": false,
             "timeout_timestamp": null,
@@ -205,7 +205,7 @@
               {
                 "public_key": {
                   "@type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
-                  "key": "A4kfZQHEbpKrv54kk22HoJTFG9IsapSJC1g9H8lap3fp"
+                  "key": "AppYS9wVYAggn7OX3EAsGD43HwJ9pHh3Cgbw6hGZiymW"
                 },
                 "mode_info": {
                   "single": {
@@ -229,7 +229,7 @@
             "tip": null
           },
           "signatures": [
-            "VRenES59l43BlodoYAeXQ5ewS0+K8Fn8dWEZwQxrCRpCB4nG7r1d+EhPH1MSWJfHCW/ctNGw202k+QduvbFTpQA="
+            "TqlYNXs8zsHDy+hPhM3COFlyH0/twkSjURbDT28GSOtoFAcegGa68anqNkX5Wsuf+XxEX+2DU/xUUxBHknpt4AA="
           ]
         }
       ]
