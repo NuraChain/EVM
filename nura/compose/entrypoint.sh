@@ -63,4 +63,8 @@ evmd config set client keyring-backend "$KEYRING_BACKEND" --home "$NODE_HOME"
 # writes app.toml and config.toml exactly as on a systemd host.
 /opt/nura/05_configure_node.sh
 
-exec evmd start --home "$NODE_HOME" --chain-id "$CHAIN_ID" --log_level info
+# The SDK turns the ws-origins list in app.toml into one literal string, "[*]",
+# which matches no browser. Passing the flag bypasses that.
+WS_ORIGINS="${JSONRPC_WS_ORIGINS:-127.0.0.1,localhost}"
+exec evmd start --home "$NODE_HOME" --chain-id "$CHAIN_ID" --log_level info \
+	--json-rpc.ws-origins "${WS_ORIGINS//[[:space:]]/}"
