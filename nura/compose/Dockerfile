@@ -18,6 +18,11 @@ COPY . .
 # can.
 ENV GOFLAGS=-buildvcs=false
 
+# proxy.golang.org redirects large modules to storage.googleapis.com, which
+# answers 403 in some regions. Go falls back on a 403 only across "|", not ",".
+# go.sum still verifies every module, whichever source serves it.
+ENV GOPROXY="https://proxy.golang.org|https://goproxy.cn|direct"
+
 RUN --mount=type=cache,target=/go/pkg/mod \
 	--mount=type=cache,target=/root/.cache/go-build \
 	make build

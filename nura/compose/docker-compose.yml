@@ -7,6 +7,12 @@ services:
     build:
       context: ../..
       dockerfile: nura/compose/Dockerfile
+      # Optional HTTP proxy for the build's downloads only; the node never uses it.
+      # Build steps run on Docker's default bridge, where container names do not
+      # resolve: use an address reachable from there, e.g. http://172.17.0.1:1080.
+      args:
+        HTTP_PROXY: ${HTTP_PROXY:-}
+        HTTPS_PROXY: ${HTTPS_PROXY:-}
     restart: unless-stopped
     environment:
       MONIKER: ${MONIKER:?}
