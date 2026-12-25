@@ -9,6 +9,7 @@ nura::load_env "$SCRIPT_DIR"
 : "${NODE_HOME:?Set NODE_HOME}"
 : "${VALIDATOR_KEY:=validator}"
 : "${GENTX_SELF_DELEGATION:=100000}"
+: "${GENTX_MEMO_IP:=1.1.1.1}"
 
 nura::require_cmd evmd jq
 
@@ -27,10 +28,13 @@ nura::run_as evmd genesis validate-genesis --home "$NODE_HOME" >/dev/null
 GENESIS_DENOM="$(jq -r '.app_state.staking.params.bond_denom' "$NODE_HOME/config/genesis.json")"
 [[ "$GENESIS_DENOM" == "$DENOM" ]] || nura::die "genesis bond_denom is '$GENESIS_DENOM' but DENOM is '$DENOM'. This is not the coordinator's genesis."
 
+# The memo is signed and published in genesis forever. Without --ip, evmd writes
+# this host's real address there. Peering uses PERSISTENT_PEERS, not the memo.
 nura::run_as evmd genesis gentx "$VALIDATOR_KEY" \
 	"${SELF_DELEGATION_BASE}${DENOM}" \
 	--chain-id "$CHAIN_ID" \
 	--gas-prices "$MIN_GAS_PRICES" \
+	--ip "$GENTX_MEMO_IP" \
 	--keyring-backend "$KEYRING_BACKEND" \
 	--home "$NODE_HOME"
 

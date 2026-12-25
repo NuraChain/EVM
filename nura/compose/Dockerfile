@@ -6,7 +6,7 @@
 # The binary must be built from this repository. evmd/app.go never mints, so an
 # upstream cosmos/evm binary computes a different app hash on the first block.
 
-ARG GO_VERSION=1.25.9
+ARG GO_VERSION=1.26.12
 
 FROM golang:${GO_VERSION}-bookworm AS build
 

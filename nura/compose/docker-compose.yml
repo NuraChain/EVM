@@ -10,7 +10,7 @@ services:
     restart: unless-stopped
     environment:
       MONIKER: ${MONIKER:?}
-      # At least the coordinator, e.g. 18455f10edd7fd19ed8dbf2fa483a9666d3838c9@43.225.90.112:26656
+      # At least the coordinator, e.g. <nodeid>@<host>:26656
       PERSISTENT_PEERS: ${PERSISTENT_PEERS:?}
       # This server's public IP or hostname, with :26656.
       EXTERNAL_ADDRESS: ${EXTERNAL_ADDRESS:?}

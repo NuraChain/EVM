@@ -15,7 +15,7 @@ sudo apt update
 sudo apt install -y build-essential ca-certificates curl git jq make sudo ufw
 ```
 
-Install the Go version required by the repository's `go.mod` (currently Go 1.25.x), then verify:
+Install the Go version required by the repository's `go.mod` (currently Go 1.26.x), then verify:
 
 ```bash
 go version

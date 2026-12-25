@@ -1,6 +1,6 @@
 {
   "app_name": "evmd",
-  "app_version": "30e02aa",
+  "app_version": "",
   "genesis_time": "1996-03-15T12:00:00Z",
   "chain_id": "nura_1020-1",
   "initial_height": 1,
@@ -13,12 +13,13 @@
         "tx_sig_limit": "7",
         "tx_size_cost_per_byte": "10",
         "sig_verify_cost_ed25519": "590",
-        "sig_verify_cost_secp256k1": "1000"
+        "sig_verify_cost_secp256k1": "1000",
+        "sig_verify_cost_mldsa65": "750"
       },
       "accounts": [
         {
           "@type": "/cosmos.auth.v1beta1.BaseAccount",
-          "address": "nura19medtgy4l40v66rdn8kne50el7glcvt8fazx5w",
+          "address": "nura1qas5jyedxj8fs0nh5hnnx460dz7hhnqqtgjzk2",
           "pub_key": null,
           "account_number": "0",
           "sequence": "0"
@@ -35,7 +36,7 @@
       },
       "balances": [
         {
-          "address": "nura19medtgy4l40v66rdn8kne50el7glcvt8fazx5w",
+          "address": "nura1qas5jyedxj8fs0nh5hnnx460dz7hhnqqtgjzk2",
           "coins": [
             {
               "denom": "anura",
@@ -181,10 +182,10 @@
                 },
                 "min_self_delegation": "1",
                 "delegator_address": "",
-                "validator_address": "nuravaloper19medtgy4l40v66rdn8kne50el7glcvt8s9tdcc",
+                "validator_address": "nuravaloper1qas5jyedxj8fs0nh5hnnx460dz7hhnqqjsmf6u",
                 "pubkey": {
                   "@type": "/cosmos.crypto.ed25519.PubKey",
-                  "key": "nyKvRqC0r060SHrg2PWd2dL0jHAIePOeyd2btK9X+tQ="
+                  "key": "jgN6871YPFF2EcvuphVMXONvCvf7vB8AsSab1Y1mphA="
                 },
                 "value": {
                   "denom": "anura",
@@ -192,7 +193,7 @@
                 }
               }
             ],
-            "memo": "18455f10edd7fd19ed8dbf2fa483a9666d3838c9@43.225.90.112:26656",
+            "memo": "c2738038b8754ae498e71d415ee274c1abf70785@1.1.1.1:26656",
             "timeout_height": "0",
             "unordered": false,
             "timeout_timestamp": null,
@@ -204,7 +205,7 @@
               {
                 "public_key": {
                   "@type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
-                  "key": "AppYS9wVYAggn7OX3EAsGD43HwJ9pHh3Cgbw6hGZiymW"
+                  "key": "A4kfZQHEbpKrv54kk22HoJTFG9IsapSJC1g9H8lap3fp"
                 },
                 "mode_info": {
                   "single": {
@@ -228,7 +229,7 @@
             "tip": null
           },
           "signatures": [
-            "k95KRf51dd7Vk74nbR5vdZKBnH4wjqhtHVZEfXoEQDVenHtT5bPnzKPvOCg7+QdwE+mEAhhXyUQLGHMET/z4LwA="
+            "VRenES59l43BlodoYAeXQ5ewS0+K8Fn8dWEZwQxrCRpCB4nG7r1d+EhPH1MSWJfHCW/ctNGw202k+QduvbFTpQA="
           ]
         }
       ]
@@ -346,7 +347,11 @@
         "max_entries": 7,
         "historical_entries": 10000,
         "bond_denom": "anura",
-        "min_commission_rate": "0.000000000000000000"
+        "min_commission_rate": "0.000000000000000000",
+        "key_rotation_fee": {
+          "denom": "anura",
+          "amount": "1000000"
+        }
       },
       "last_total_power": "0",
       "last_validator_powers": [],
@@ -354,7 +359,9 @@
       "delegations": [],
       "unbonding_delegations": [],
       "redelegations": [],
-      "exported": false
+      "exported": false,
+      "consensus_key_rotation_history": [],
+      "pending_consensus_key_rotations": []
     },
     "transfer": {
       "port_id": "transfer",
@@ -371,7 +378,7 @@
   "consensus": {
     "params": {
       "block": {
-        "max_bytes": "22020096",
+        "max_bytes": "55600190",
         "max_gas": "150000000"
       },
       "evidence": {

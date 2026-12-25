@@ -157,6 +157,8 @@ jq \
 	--arg werc20 "$WRAPPED_NATIVE_ADDRESS" \
 	--arg vesting "$VESTING_PRECOMPILE" '
   .app_state.staking.params.bond_denom = $denom |
+  # Genesis validation requires the fee in the bond denom; the SDK defaults to "stake".
+  .app_state.staking.params.key_rotation_fee.denom = $denom |
   .app_state.staking.params.unbonding_time = $unbonding_time |
   # The SDK default of 100 blocks jails a validator after about 2.5 minutes
   # offline at 3s blocks, too short for routine maintenance.

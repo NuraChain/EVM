@@ -140,7 +140,7 @@ swagger = false
 address = "tcp://localhost:1317"
 
 # MaxOpenConnections defines the number of maximum open connections.
-max-open-connections = 1000
+max-open-connections = 1024
 
 # RPCReadTimeout defines the CometBFT RPC read timeout (in seconds).
 rpc-read-timeout = 10
@@ -347,7 +347,7 @@ allow-insecure-unlock = false
 evm-timeout = "5s"
 
 # TxFeeCap is the global tx-fee cap for send transaction. Default: 1eth.
-txfee-cap = 1
+txfee-cap = 0
 
 # FilterTimeout defines when an idle filter expires.
 # Filters are reclaimed via this idle sweep (matching upstream go-ethereum);
@@ -391,7 +391,7 @@ enable-indexer = true
 metrics-address = "127.0.0.1:6065"
 
 # Maximum number of requests in a batch.
-batch-request-limit = 1000
+batch-request-limit = 512
 
 # Maximum number of bytes returned from a batched call.
 batch-response-max-size = 25000000
